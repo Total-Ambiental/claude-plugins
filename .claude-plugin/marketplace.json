@@ -1,0 +1,12 @@
+{
+  "name": "total-ambiental",
+  "metadata": { "description": "Plugins para a equipe da Total Ambiental." },
+  "owner": { "name": "Total Ambiental" },
+  "plugins": [
+    {
+      "name": "total-ambiental",
+      "source": "./plugins/total-ambiental",
+      "description": "Consulte as Aplicáveis, compare PDFs e prepare alterações para revisar na Total Ambiental."
+    }
+  ]
+}

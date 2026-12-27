@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "total-ambiental": { "type": "http", "url": "https://api.taengenharia.com.br/mcp" }
+  }
+}
